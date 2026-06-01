@@ -1,0 +1,13 @@
+.pytest_cache/ 
+*.zip 
+__pycache__/ 
+*.pyc 
+.env 
+node_modules/ 
+dist/ 
+build/ 
+CookHero-main/reports/ 
+CookHero-main/.pytest_cache/ 
+CookHero-main/frontend/node_modules/ 
+CookHero-main/docs/*.mp4 
+CookHero-main/docs/*.gif 

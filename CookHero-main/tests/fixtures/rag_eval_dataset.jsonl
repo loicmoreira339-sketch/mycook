@@ -1,0 +1,1 @@
+{"id":"q001","query":"番茄炒蛋怎么做？","expected_doc_ids":["doc-1"],"expected_dish_names":["番茄炒蛋"],"expected_chunk_types":["steps"],"expected_answer_keywords":["番茄","鸡蛋","翻炒"],"scope":"global"}
